@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Moon, Sun, ArrowRight, Star, Quote, ChevronDown, Check, Menu, X, Mail, Phone } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { motion, AnimatePresence, type Variants } from 'framer-motion';
+import { Moon, Sun, Star, Quote, ChevronDown, Check, Menu, X, Mail, Phone } from 'lucide-react';
 import auraLux2 from './assets/AuraLux2.jpg';
 import auraLux4 from './assets/AuraLux4.jpg';
 import kindheitswunde from './assets/kindheitswunde.jpg';
@@ -75,12 +75,12 @@ function App() {
     }
   };
 
-  const fadeInUp = {
+  const fadeInUp: Variants = {
     hidden: { opacity: 0, y: 40 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } }
+    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: 'easeOut' as const } }
   };
 
-  const staggerContainer = {
+  const staggerContainer: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
